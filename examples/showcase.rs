@@ -1,4 +1,4 @@
-//! Renders one day of day-ahead zonal prices from a recorded NYISO file, served by a local
+//! Renders one day of day-ahead zonal prices from an invented file in the NYISO layout, served by a local
 //! mock server so it runs offline: `cargo run --example showcase`.
 
 use nyiso::{chrono::NaiveDate, Client, Level, Source};

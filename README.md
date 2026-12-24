@@ -1,5 +1,11 @@
 # nyiso-rs
 
+Read New York's wholesale power prices, load and fuel mix from Rust with no API key.
+
+![Day-ahead zone prices from an invented file](docs/showcase/showcase.png)
+
+*Real output on invented sample data; more in [docs/showcase.md](docs/showcase.md).*
+
 Async Rust client for NYISO's public market data. No account and no API key:
 NYISO publishes everything as CSV files on `mis.nyiso.com`. This crate hides the
 file naming, the switch from daily files to monthly zip archives for older days,
@@ -153,6 +159,10 @@ Fixtures in `tests/fixtures/` are synthetic: the real response shapes, field nam
 This is an independent client for publicly posted files. It is not affiliated with
 or endorsed by the New York Independent System Operator. Check NYISO's terms of use
 before heavy automated retrieval, and keep the default retry backoff in place.
+
+## Related crates
+
+No crate on crates.io covers NYISO. Checked on crates.io 2026-12-24.
 
 ## Terms, attribution and notices
 
